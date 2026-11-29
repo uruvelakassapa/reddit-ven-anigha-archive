@@ -14,6 +14,172 @@ toc-depth: 2
 
 # Ven Anīgha Reddit Archive 2026
 
+**r/HillsideHermitage** | Posted by spiffyhandle _2026-11-22 17:34:29_
+### [Ordination vs restrained lay life - with a chronic illness?](https://www.reddit.com/r/HillsideHermitage/comments/1y2uwpq/ordination_vs_restrained_lay_life_with_a_chronic/)
+
+tldr - **What are the benefits of ordaining vs living as a restrained 8 preceptor in lay life?**
+
+Due to a chronic illness, there are additional disadvantages and considerations for me to ordain. But, what are the particular advantages of ordination and specific limitations of lay life? I really want to know what the tradeoffs are so I can make a good decision.
+
+I don't want to get into the weeds of my illness, but I'm symptom free as long as I take medication daily and get enough sleep. Despite medication, I get periodic flare ups every few years that cause me to be hospitalized. Without hospitalization, I would probably die. Insurance is complicated. I have insurance that might carry over to the robes or I might have to figure something else out. 
+
+Regardless of if I am a monk or a layperson, I'm going to have flare ups and need hospital care. What's different is I anticipate (rightly or wrongly) having more flare ups in monk life due to irregularities with receiving maintenance care. After an episode, it takes 3 to 6 months to fully recover; until then, I can do chores and meditate but things like reading or complex tasks like coding (not relevant for monk life) *can* be difficult or I can't do them for long.
+
+Even if I find a monastery that will ordain me, there might be complications if I need to leave monasteries and get set up in a new environment. One accommodation I think I need is AC for summer heat waves so I can sleep. Extended periods of poor sleep can result in a flare up. If I'm a lay person visiting monasteries, I can choose to only visit during colder months.
+
+If I didn't have this illness, ordination would be the obvious decision. But in lay life, I can more readily manage my environment and ensure I always have the medicine I need. 
+
+If you trust my judgement that this illness is easiest to manage in Western countries (probably USA), then I'm looking at Western TFT monasteries or lesser known Sri Lankan house monasteries (not forest). I can't fly to Sri Lanka and just ordain as I think I would have a very poor time managing my illness.
+
+Finally, I believe I could successfully live as an 8 preceptor in lay life given that I am already doing so. And It's likely I would have significant opportunities for seclusion in lay life as I could live on disability income and not need to work much.
+
+---
+
+#Misc. Thoughts
+
+
+So that's the gist of my question. What follows are my own thoughts.
+
+* Lay people are capped at non-return while monks can go to arahant. This seems unimportant given how far away even stream entry is for me.
+
+* Monks aren't supposed to handle money and are completely dependent on others even to eat. How much of a difference does this make?
+
+* Even if medicine is free, monks are dependent on someone to pick it up. I bet this works most of the time, but what happens to me if the person donating a ride just doesn't show up that day and I have to miss some doses of medicine? It wouldn't always be a problem but I could be hospitalized.
+
+* Being a monk is a constant reminder that nibbana is the most important thing for me.
+
+* Being in lay life, I'm worried there's a greater chance of slacking. I don't see myself backsliding on the 8 precepts but I do see myself getting caught up in worldly affairs.
+
+* Maybe there's a way to be a lay steward of a monastery? I'd have control over my medicine but it would be more restrained than living as a true householder.
+
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1y2uwpq/ordination_vs_restrained_lay_life_with_a_chronic/19t4ese127eo3/)** _2026-11-24 14:01:27_
+
+> 
+What are the benefits of ordaining vs living as a restrained 8 preceptor in lay life?
+
+The main thing to keep in mind is that, just naturally by being a layperson and living a lay lifestyle, everyone has built up habits, comfort zones and attachments associated with that lifestyle. 
+People will not naturally go against those, or even notice them, while remaining within the same environment. This
+ is one of the main reasons that going forth is beneficial.
+
+So if ordination is impractical in your situation (which you must judge for yourself; based on what you say it sounds like it) 
+you have to make more effort yourself to dig up those attachments and undermine them by yourself. This is not easy. You will also not have the benefit of the external statement and form that reflects your own values and separates you from that lay environment. 
+
+It's absolutely possible to do, however, and it's the same practice either way. Spending time at monasteries is a good idea; longer stays if possible as opposed to just a week at a time.
+
+**[spiffyhandle](https://www.reddit.com/r/HillsideHermitage/comments/1y2uwpq/ordination_vs_restrained_lay_life_with_a_chronic/19t4kymg4k8hv/)**
+
+Now I know there is another thing I need to do besides not let myself become complacent and slack. I'm grateful for having a blind spot pointed out.
+
+>  The main thing to keep in mind is that, just naturally by being a layperson and living a lay lifestyle, **everyone has built up habits, comfort zones and attachments associated with that lifestyle**.  People will not naturally go against those, or even notice them, while remaining within the same environment. This  is one of the main reasons that going forth is beneficial.
+
+Do you have any examples you could share?
+
+I have thought about my own life and I think attachments to a certain way of living is a big blind spot for me. I can see habits, but it's hard to see if they are just a matter of convenience or an attachment. For example, I tend to eat the same types of foods, go to the same places (grocery stores, parks), have a comfortable home environment and so on.
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1y2uwpq/ordination_vs_restrained_lay_life_with_a_chronic/19t64gmnml7np/)** _2026-11-25 13:04:10_
+
+> Do you have any examples you could share?
+
+It could be almost anything - preferences, routines, having your environment set up in a certain way, ways of doing things, 'alone time,' company, not being told what to do, (or being told what to do). 
+No one can tell you what your attachments are. 
+
+> I can see habits, but it's hard to see if they are just a matter of convenience or an attachment.
+
+What defines an attachment or comfort zone is the mental stickiness to it and resistance or concern about something interfering with it. 
+
+The only way to uncover them is either by physically putting yourself in a situation where things are very different to what you are used to, and seeing what your mind is resisting there, or by questioning yourself mentally, e.g. by thinking of yourself in a completely alien environment, or just reflecting on "what if this were to change?"   
+
+Also, just to note, a potentially easy trap to fall into with this might be to think it's about literally going out of your way to change your habits or routines, or doing things differently for the sake of it. And it's not. If you do recognise that something is unwholesome, sticky - only then it is beneficial to change it. Otherwise, changing the habits would become just another observance that has no practical value.
+
+
+---
+
+**r/HillsideHermitage** | Posted by traderjonk _2026-11-22 15:26:58_
+### [On Enduring Anxiety, Irritation, Anger...](https://www.reddit.com/r/HillsideHermitage/comments/1y2rw65/on_enduring_anxiety_irritation_anger/)
+
+1.   
+I am a layperson who is not yet established in virtue, but is practicing by keeping the precepts.   
+I take on the precepts with the attitude that they will never be broken, but admittedly I eventually fail by breaking celibacy and have to re-establish myself. 
+
+My understanding is that since I am not yet established in virtue, I lack Right View.
+
+It seems like where I'm at right now, my task is to grit my teeth and primarily focus on not breaking any precept so that I can be established in virtue, so that I will cultivate Right View.   
+  
+(Please correct me if at this point, I am incorrect)
+
+2. Due to this, it seems that any attempt or attitude that I have will be implicitly wrong, specifically enduring anxiety, irritation, anger, etc. 
+
+My specific example: I live at home with my parents, whom hate each other. The home environment is extremely negative. Everyday, I experience unfavorable feelings and emotions due to this as my home is filled with swearing, arguing, slamming, etc. 
+
+I used to have the belief that these external things were the problem themselves, but now it seems that my belief is leaning towards that the problem is that I crave on account of these experiences. Essentially, my internal attitude would verbally be expressed as, "I wish these circumstances were different."
+
+And so when subjected to these painful feelings/emotions under these circumstances, my mind suggests, "Let's get out of this environment by doing work at the library." or, "Let's go for a walk."
+
+Then I investigate the intention of this suggestion and I find that it's rooted in aversion. I want to run away from this pain by removing myself from this environment. 
+
+So then a second suggestion arises, "I must stay here and endure this because if I go for a walk or to the library then I add fuel to the craving and never get to go on the path towards actually uprooting this issue." 
+
+Then, a third suggestion arises, "Whatever is you think you are perceiving, or whatever you think is the correct course of action, is already wrong because you aren't even established in virtue yet. Therefore you are viewing things under the Wrong View." 
+
+3. Is my assessment of my situation correct? My conclusion is that is have to first become established in virtue, no matter what - full stop, not negotiable. Everything else is futile for me.
+
+
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1y2rw65/on_enduring_anxiety_irritation_anger/19t2hvooliylg/)** _2026-11-23 12:16:30_
+
+>  Is my assessment of my situation correct? My conclusion is that is have to first become established in virtue, no matter what - full stop, not negotiable. 
+ 
+
+Correct. You should make that the number 1 priority.  
+
+At the same time, virtue will not automatically give you the right view and remove the wrong views. What will lead to right view is the kind of investigation of your own intentions and motivations that you are describing, on the basis of virtue. You can and should be starting to develop that self-transparency, even if your virtue is not yet perfectly established. They will reinforce each other. 
+
+ So most practically speaking, aim to not break the precepts, no matter what, and do not act out of coarse sensuality and ill-will by body or speech. Apart from this, don't worry too much about making the perfect choices ('should I go for a walk or not...'). But work to be as honest and clear with yourself as you possibly can about WHY you are doing whatever you are doing – without even necessarily changing it, if it is not breaking the precepts.
+
+
+---
+
+**r/HillsideHermitage** | Posted by mentalw0rk _2026-11-21 19:29:44_
+### [Reflections about the 6 sense "fields", "faculties" & ownership](https://www.reddit.com/r/HillsideHermitage/comments/1y25c3g/reflections_about_the_6_sense_fields_faculties/)
+
+In the suttas, the term **AYATANA** (domain, field, extent) is used. I will use "domains" as it feels more intuitive for me. These reflections and questions would equally apply to the 6 sense domains, but I will focus on the visual domain to make this easier to write (and read, hopefully).
+
+So, if one is trying to understand the **AYATANA** (domain) of the **CAKKHU** (eye) , rather than thinking about the fleshy thing in my eye socket, is it more like the visual domain? The "field" where sights are found?
+
+Or alternatively, the **INDRIYA** (faculty, power, ability) to cognize sights? The capacity for sights to be present in my experience?
+
+The **presence** of those sights within the visual domain **is what consciousness is** (vinnana). And that's also why those 3 are inseparable. The-presence-of-sights-in-the-visual-domain. There can be no abstract "presence" if there are no particular sights that are present, and there can be no particular sights that are present if there is no general visual domain. So they are more like 3 inseparable aspects of one seamless experience, that all depend on each other. They are **NOT** 3 separate components that interact like in a scientific experiment or something.
+
+One might feel content to stop there. Since the visual domain is more general than the particular sights, it's natural to feel that it's somehow independent or more important than everything else. Sure, the GENERAL visual domain does not depend on a PARTICULAR sight. This capacity to see/ the domain of sight is more general than particular visual objects. One day I might see a bunch of red things, and the next day I might see a bunch of blue things. Regardless, the common factor to both is that **there is a visual domain**. The **phenomenon of seeing** is the overarching thing that has not changed even if particular sights have changed.  I still have the **INDRIYA** of sight, **the power of sight** that I can direct this way or that way.
+
+By not pushing this further, it leaves room for ambiguity; it allows us to keep our unquestioned sense of ownership over the visual domain / faculty of sight. Because it endures more than particular sights, **it feels atleast a LITTLE BIT** permanent, in my control, independent, reliable, safe, pleasurable, and fit to be regarded as "mine". Because it endures more than particular sights, **it feels safer, so naturally it feels like it's more no "my side", more "I", as opposed to those sights which are "other"?**
+
+But If we do push further, we can ask, could there be a visual domain if there were no sights whatsoever?
+
+**IF ALL particular sights were destroyed, could there be a general visual domain? IF ALL particular sights** **were destroyed, could I still have the "power" to see?** How would that even work? Even in imagination, what is "the power to see" if there are are no things to see? What is the "visual domain" if there are no sights?
+
+No matter how much you exert your will, how could you "direct" your sight if there is nowhere to direct it to? Similar to the king without a kingdom, your power is not yours, if it depends on the thing you're exerting power over.
+
+Even if one repeats over and over again that particular pleasant sights are impermanent, the overall domain / power of sight itself is left unquestioned. So one feels a sense of ownership over sight itself. "My sight", or "my ability to see". **If I own the domain that "contains" the sights**, I also own the particular sights. **So I will be affected (contacted, struck) either pleasantly or unpleasantly by whatever sights arise "within" that domain.**
+
+So then, the only way to be unaffected by pleasant /unpleasant sights is **to see the dependence** of the eye domain? To see that what I take as mine (my sight, my power to see) depends on there being sights (which are "other", foreign, not mine, not in my control)? When I say "depend" I don't mean like there is person 1 and person 2 depending on each other\*\*, but more like, they are not even definable without each other. You can't define them in isolation even in imagination.\*\*
+
+The "eye" as in visual domain, ability to see things, belongs to Mara, etc. And with all this reflection, the necessity of restraint  becomes more clear. If you're already delighting in the particular sights, how can you claim to be undoing the delight in the entire domain of sight itself?
+
+If any of this contradicts the suttas or phenomenology, please let me know. This is more of a brainstorm, trying to gather my thoughts.
+
+**[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1y25c3g/reflections_about_the_6_sense_fields_faculties/19t5dy3n971uq/)** _2026-11-25 03:09:42_
+
+>So then, the only way to be unaffected by pleasant /unpleasant sights is to see the dependence of the eye domain?
+
+The only way is actually for the citta to lose its passion/resistance in regard to the sense domain as a whole. That's important to remember because the mental action of going over the reflections you're describing, even though arguably correct, often occurs through overlooking a certain pressure/hindrance (and I'd add that the more aspects and connections are present in the reflection, the more likely that is to be the case—i.e., the more disconnected from the real training it is). The liability to be moved by sights will not cease on that basis even if the reflections are perfect in their content.
+
+So really, it's by discerning and containing the citta's impulses towards *any* sight, sound, smell, taste, touch, or thought, that the sense domains would on their own start to appear as they are (similarly to what's described [here](https://suttas.hillsidehermitage.org/?q=sn35.246)).
+
+
+---
+
 **r/HillsideHermitage** | Posted by FeelingTemper _2026-10-25 18:56:37_
 ### [What is the correct view of "finish line" for establishing virtue?](https://www.reddit.com/r/HillsideHermitage/comments/1xfakil/what_is_the_correct_view_of_finish_line_for/)
 
