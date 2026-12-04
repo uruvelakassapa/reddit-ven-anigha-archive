@@ -1,6 +1,6 @@
 # Ven Anīgha Reddit Archive
 
-Archives Reddit comments by [Venerable Anīgha](https://www.reddit.com/user/Bhikkhu_Anigha/comments/) and [Sister Medhini](https://www.reddit.com/user/Sister_Medhini/comments/).
+Archives Reddit comments by [Venerable Anīgha](https://www.reddit.com/user/Bhikkhu_Anigha/comments/), [Sister Medhini](https://www.reddit.com/user/Sister_Medhini/comments/) and [isidatto](https://www.reddit.com/user/isidatto/comments/).
 
 **Browse the archive:** [uruvelakassapa.github.io/reddit-ven-anigha-archive](https://uruvelakassapa.github.io/reddit-ven-anigha-archive/)
 

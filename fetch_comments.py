@@ -13,7 +13,7 @@ import db
 
 load_dotenv()
 
-TARGET_USERNAMES = ["Bhikkhu_Anigha", "Sister_Medhini"]
+TARGET_USERNAMES = ["Bhikkhu_Anigha", "Sister_Medhini", "isidatto"]
 LIMIT = int(os.getenv("LIMIT")) if os.getenv("LIMIT") else None
 
 

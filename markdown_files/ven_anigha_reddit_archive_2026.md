@@ -154,6 +154,16 @@ The "eye" as in visual domain, ability to see things, belongs to Mara, etc. And 
 
 If any of this contradicts the suttas or phenomenology, please let me know. This is more of a brainstorm, trying to gather my thoughts.
 
+**[isidatto](https://www.reddit.com/r/HillsideHermitage/comments/1y25c3g/reflections_about_the_6_sense_fields_faculties/19t2wn7kixelg/)** _2026-11-23 17:47:32_
+
+>So they are more like 3 inseparable aspects of one seamless experience, that all depend on each other
+
+While theoretically this may be correct, that's not how anyone would be able to see their experience phenomenologically. The result of the contemplations you've mentioned should be in-fact to *discern* the seam between the general and the particulars. This would be at the level you mention later on
+
+>**If I own the domain that "contains" the sights**, I also own the particular sights. **So I will be affected (contacted, struck) either pleasantly or unpleasantly by whatever sights arise "within" that domain.**
+
+Feeling being there means ownership is there without you having a say in the matter. So that ownership would be undone by *seeing* the feeling simultaneously there in regard to any domain that stands out at that point in time (with the mental domain being the most fundamental needing to be clarified). Like you mentioned, if any you're already delighting with sights with bodily and mental actions, you're not seeing or undoing anything.
+
 **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1y25c3g/reflections_about_the_6_sense_fields_faculties/19t5dy3n971uq/)** _2026-11-25 03:09:42_
 
 >So then, the only way to be unaffected by pleasant /unpleasant sights is to see the dependence of the eye domain?
@@ -161,6 +171,26 @@ If any of this contradicts the suttas or phenomenology, please let me know. This
 The only way is actually for the citta to lose its passion/resistance in regard to the sense domain as a whole. That's important to remember because the mental action of going over the reflections you're describing, even though arguably correct, often occurs through overlooking a certain pressure/hindrance (and I'd add that the more aspects and connections are present in the reflection, the more likely that is to be the case—i.e., the more disconnected from the real training it is). The liability to be moved by sights will not cease on that basis even if the reflections are perfect in their content.
 
 So really, it's by discerning and containing the citta's impulses towards *any* sight, sound, smell, taste, touch, or thought, that the sense domains would on their own start to appear as they are (similarly to what's described [here](https://suttas.hillsidehermitage.org/?q=sn35.246)).
+
+**[isidatto](https://www.reddit.com/r/HillsideHermitage/comments/1y25c3g/reflections_about_the_6_sense_fields_faculties/19tkpocah1rfl/)** _2026-12-03 17:19:34_ *(in reply to Dhammanupassi)*
+
+For the statement OP was referring to, taken as a fact in and of itself would simply be intellectual understanding. It's on the same level as when practitioners, who are immersed in sensuality, would claim that "everything is impermanent". So again, such descriptions of experience would need to be seen for what they are on the basis of a tamed mind. Practically that would boil down seeing the two simultaneous perspectives available to you. The result of continual discernment of that would be understanding which wouldn't be confined to describing the structure of one's experience in these specific ways.
+
+
+---
+
+**r/HillsideHermitage** | Posted by Phassa _2026-10-27 16:54:57_
+### [Food cravings](https://www.reddit.com/r/HillsideHermitage/comments/1xgxzci/food_cravings/)
+
+How much will it be an obstacle to give in every now and then to food cravings? Considering the remaining precepts are followed. I sometimes get these pangs, I know it's most likely not out of hunger but out of looking for stimulation, an experience. Is giving in even a little bit in these tiny ways (or e.g. having tea for the same reasons) derailing the whole project? I know Ajahn likes to bring up the simile of purifying gold but I cannot really tell how much of an issue this is - if it's a lump of excrement or a tiny speck.
+
+But since my mind decides to pressure me about this I think the answer is obvious - endure. It's not even about these things but my minds longing towards them.
+
+**[isidatto](https://www.reddit.com/r/HillsideHermitage/comments/1xgxzci/food_cravings/19rrute34qb1e/)** _2026-10-28 08:51:37_
+
+It’s not derailing the whole project. Anyone who takes on the training in earnest will feel, especially in the beginning, that their conduct is very far from what the training asks. This is a natural result of starting to question their reasons behind many decisions that they never thought about before. As countless HH talks say, “it’s not going to be done overnight”. Derailment can only occur if you willingly deceive yourself into believing that something clearly motivated by unwholesome intention is not a problem (i.e. that it never needs to be addressed).
+
+Knowing when one doesn’t have what it takes to overcome a certain obstacle at that point in time, and then making sure to protect one’s remaining progress (the other precepts in this case), is an important subtlety to develop and refine over the course of one’s practice. Being severely deficient in that recognition leads people to take on far more than they can handle and crashing out, or choosing to do nothing about their situation because the eventual standard seems unreachable.
 
 
 ---
@@ -182,6 +212,12 @@ The pressure itself completely disappears. The mind just stops pressuring you en
 **[Bhikkhu_Anigha](https://www.reddit.com/r/HillsideHermitage/comments/1xfakil/what_is_the_correct_view_of_finish_line_for/19rrptaiqn8bp/)** _2026-10-28 06:59:27_
 
 It will be one or the other in different scenarios. What matters is that you no longer actually break the precepts in either case.
+
+**[isidatto](https://www.reddit.com/r/HillsideHermitage/comments/1xfakil/what_is_the_correct_view_of_finish_line_for/19rrtsz7hjkkh/)** _2026-10-28 08:28:56_
+
+If the pressure disappears completely and you know that there is no liability for it to rise again, that is arahantship. So that is not a necessary precondition for being established in virtue. Virtue is established when the mind (not you) understands that only by attending to the pressure rightly (with *yoniso*) can the liability to all pressures be overcome.
+
+In order to develop that right attention, one needs to undertake the gradual training with the 8 precepts and question one’s own understanding of the practice (including what right attention is). If done successfully, that person would be able to become indifferent to the pressure, if they choose, by establishing that correct attention in a fingersnap, as the Suttas say.
 
 
 ---

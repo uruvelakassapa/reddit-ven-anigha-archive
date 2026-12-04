@@ -22,7 +22,7 @@ BOOKS_DIR_DEFAULT = "books"
 REPO_URL = "https://github.com/uruvelakassapa/reddit-ven-anigha-archive"
 SITE_URL = "https://uruvelakassapa.github.io/reddit-ven-anigha-archive/"
 HH_URL = "https://www.hillsidehermitage.org/"
-TEACHERS = frozenset({"Bhikkhu_Anigha", "Sister_Medhini"})
+TEACHERS = frozenset({"Bhikkhu_Anigha", "Sister_Medhini", "isidatto"})
 
 # Conservative sutta refs only (web viewer enrichment — not applied to MD/EPUB).
 _SUTTA_RE = re.compile(r"\b(DN|MN|SN|AN)\s*(\d+(?:\.\d+)?)\b", re.IGNORECASE)
@@ -588,7 +588,7 @@ def page_shell(
     body: str,
     *,
     root: str = "",
-    description: str = "Archive of Reddit discussions with Ven. Anīgha and Sister Medhini.",
+    description: str = "Archive of Reddit discussions with Ven. Anīgha, Sister Medhini and u/isidatto.",
 ) -> str:
     site_root = root if root else "./"
     return f"""<!DOCTYPE html>
@@ -613,7 +613,7 @@ def page_shell(
           <a href="{REPO_URL}" rel="noopener noreferrer" target="_blank">GitHub</a>
         </nav>
       </div>
-      <p>Comments by Bhikkhu Anīgha &amp; Sister Medhini</p>
+      <p>Comments by Bhikkhu Anīgha, Sister Medhini &amp; u/isidatto</p>
       <p class="offline-bar" hidden>
         <button type="button" class="chip" id="offline-save">Save offline</button>
         <span id="offline-status" role="status" aria-live="polite"></span>
@@ -815,8 +815,8 @@ def render_home(
     body = f"""    <section class="card">
       <h2>About</h2>
       <p>This site presents archived Reddit Q&amp;A involving
-      <strong>Bhikkhu Anīgha</strong> and <strong>Sister Medhini</strong>
-      (chiefly r/HillsideHermitage). See also
+      <strong>Bhikkhu Anīgha</strong>, <strong>Sister Medhini</strong> and
+      <strong>u/isidatto</strong> (chiefly r/HillsideHermitage). See also
       <a href="{HH_URL}" rel="noopener noreferrer" target="_blank">Hillside Hermitage</a>.
       Thread pages show teacher replies; turn on
       <strong>Show user replies</strong> for the comments they answered.
