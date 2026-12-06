@@ -14,6 +14,34 @@ toc-depth: 2
 
 # Ven Anīgha Reddit Archive 2026
 
+**r/HillsideHermitage** | Posted by Either-Ad-3561 _2026-12-04 08:09:12_
+### [How to avoid delight in ordinary activity like food](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/)
+
+I have a question regarding the practice of non-delight, particularly in relation to food.  
+When we see or smell appetizing food, pleasant feelings and perceptions seem to arise naturally. How does one recognize the subtle attitude of delight as distinct from the pleasantness of the experience itself? At what point does experiencing pleasantness become delighting in it?  
+I find it relatively easier to recognize the danger in grosser forms of sensual indulgence. However, with ordinary activities such as eating, where some degree of pleasantness seems almost unavoidable, the danger is much more subtle and difficult to discern.  
+How should one contemplate the danger in such situations and cultivate non-delight without developing aversion towards pleasant feelings or food itself?
+
+Thank you, for your guidance.
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/19togiqgx4goz/)** _2026-12-05 19:42:47_
+
+> At what point does experiencing pleasantness become delighting in it?
+
+When you start wrongly attending the pleasant aspects at the expense of the broader context of the necessity of eating, in the case of food.
+
+Pleasantness in itself is not the problem, careless and ignorant engagement towards it is.
+ And that is why, in the case of other unnecessary forms of sensual engagement, merely intentionally looking at the beautiful objects that are incitive of lust, or letting the mind think about them, is a problem. 
+
+> How should one contemplate the danger in such situations and cultivate non-delight without developing aversion towards pleasant feelings or food itself?
+
+Practically, one has to initially make an active effort to develop/uncover the context for eating that contains and undermines the delight in it, because that context is being overlooked by default.  
+
+ E.g. Contemplating the body as an organ-filled heap that is utterly dependent on this fuel that it burns through every day; the fact that you have absolutely no notion of, let alone a say in, what happens to the food, how it is processed and what consequences it has in your body after you swallow it; the fact that if you were to stop eating, you would die, and so lose any chance of practicing the Dhamma rightly so as to overcome the desire for food, and for everything else.
+
+
+---
+
 **r/HillsideHermitage** | Posted by spiffyhandle _2026-11-22 17:34:29_
 ### [Ordination vs restrained lay life - with a chronic illness?](https://www.reddit.com/r/HillsideHermitage/comments/1y2uwpq/ordination_vs_restrained_lay_life_with_a_chronic/)
 
