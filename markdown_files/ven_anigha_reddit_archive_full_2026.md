@@ -14,6 +14,36 @@ toc-depth: 2
 
 # Ven Anīgha Reddit Archive 2026
 
+**r/HillsideHermitage** | Posted by Acceptable_Put_2967 _2026-12-09 01:02:36_
+### [Perspectives & Advice](https://www.reddit.com/r/HillsideHermitage/comments/1ygdhvf/perspectives_advice/)
+
+**Little context:** I have been very scrupulously fulfilling the five precepts plus celibacy (although I have some problem with restraint regarding agreeable forms seen by the eye) plus not eating after lunch for at least a year.
+
+Recently I have been shifting my practice from the Goenka tradition (which puts emphasis on "meditation" technique but also some degree of Sila) towards what I understand is HH approach so in the last months I have been working more on sense restraint and watching the movements of the Citta according to the vedana of the moment and the pressures for sensual lust. I am also considering moving to a more secluded place (for the last months I have been living in a big city with my old parents and I am not sure is the best environment).
+
+**Question:** It is about entertainment. I have known for some years now that I need to restrain myself in this aspect to go further in life and not to mention on the Buddha´s path. I mostly fail at this by spending a lot of time on youtube, reddit, social media and news. 
+
+Besides the pressure I feel I see two additional problems in quitting this addiction or habit. The first is that a very small amount of news and some degree of wholesome content on youtube and reddit is not really in itself a problem at the moment for me but once I am in this terrain its difficult to draw the line. The second and most important is that at the moment I am not working and there isnt much I need to do during the day so if I quit this entertainment what am I supposed to do with all the free hours that I have in the day? Sitting or walking for hours and hours just contemplating the Citta? Some charity work?
+
+I would appreciate any reflections or criticism you may have on this. Thanks for reading, and have a nice day.
+
+
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1ygdhvf/perspectives_advice/19tv2nq7sj4sj/)** _2026-12-09 12:41:54_
+
+'Non-activity' or 'just contemplating the citta' is NOT the point at this stage.
+The priority should be studying the suttas and the talks, thinking about them, re-studying them, and learning more accurately what the practice entails, what to look for, how to attend to things and think in the right way. That alone should give you plenty to do.  
+
+Aside from this, If you find yourself with too much free time, you can find
+ useful and beneficial things to do or to learn. MANUAL, not on a screen. Even better if it forces you to go out of comfort zones and to become more capable, independent and able to look after yourself in the world. Charity work is fine, as long as it's not too unnecessarily distracting (some forms of volunteering are really more of an excuse for socialising.) This obviously doesn't mean making yourself busy all day long,
+ it's good to leave at least some time to 
+study, think and be alone with yourself. 
+
+As for entertainment, if youtube is too addictive, don't use youtube. You can find all the talks on the archive on the HH website. Don't look at or listen to news. If you can't avoid it and have to listen to it, then sure, that's not a problem in itself, but there's absolutely no reason to seek it out.
+
+
+---
+
 **r/HillsideHermitage** | Posted by Either-Ad-3561 _2026-12-04 08:09:12_
 ### [How to avoid delight in ordinary activity like food](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/)
 
@@ -38,6 +68,51 @@ Pleasantness in itself is not the problem, careless and ignorant engagement towa
 Practically, one has to initially make an active effort to develop/uncover the context for eating that contains and undermines the delight in it, because that context is being overlooked by default.  
 
  E.g. Contemplating the body as an organ-filled heap that is utterly dependent on this fuel that it burns through every day; the fact that you have absolutely no notion of, let alone a say in, what happens to the food, how it is processed and what consequences it has in your body after you swallow it; the fact that if you were to stop eating, you would die, and so lose any chance of practicing the Dhamma rightly so as to overcome the desire for food, and for everything else.
+
+**[meshinthesky](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/19tr0mp5mh56p/)**
+
+> Practically, one has to initially make an active effort to develop/uncover the context for eating that contains and undermines the delight in it.
+
+If possible, I would like some feedback of my attempts to "unresist the feeling" 🙏, as almost always, when trying to follow HH teachings on doing this or that, at some point I got to the point where I think "I may be doing it right"... but eventually I realize I was just plain wrong.
+
+
+> To put this in different words: when something a person sees is pleasing, **he habitually ‘sticks’ to it** and welcomes it, while forgetting the seeing of it.
+
+The following scenarios start when I find already myself resisting a noticeable feeling, and then I try to undo my "part and responsibility" of such resistance, without denying any experience, but enduring them at the right level.
+
+Unpleasant: Whether it comes from a pain or discomfort from the body, or by being contacted with some unwanted sense object, usually thoughts, what I do is to: 1) be aware I am resisting it. 2) unfocus from the particulars I am attending and gain perspective of: the general situation, the presence of the feeling, the natural aversion coming from the senses, my gratuitously active resistance to the feeling and the experience. 3) stop my reactions to such feeling, mainly bodily tensions and mental expectations and attitudes. 4) remain observing the situation by keeping such widen perspective.
+
+This makes the presence of the feeling (and physical pain if present) bearable, and lessens a big deal the perceived resistance from the mind, calming it, even if the underlying "I don't want this" of citta is still palpable in the background.
+
+Question) This seems correct to me. Is it so?
+
+Pleasant: If it is from a thought, just unabsorbing myself from it, makes almost always the intensity of the pleasant feeling almost fade away. Either, if I keep resisting it's too of a subtle phenomena for me to catch it (as opposed to the unpleasant thoughts, when even if I am unabsorb from the thoughts, or they stop altogether, them the underlying resistance of the mind towards having experienced such thought still remains quite noticeable), or if there's a slight tendency towards the delight in the lessened pleasant feeling, by attending to the futility of delighting in such thought it is enough to gain distance from it.
+
+Almost all other noticeable pleasant feelings come from lying down on my back, or eating. I try to unresist them like with unpleasant feelings but I need an additional step between 3 and 4 (otherwise it doesn't work most of the times). This extra step involves playing with perceptions.
+
+If I am lying down on my back feeling pleasant, I would describe that extra step as: let me reframe my experience of lying down on the back by attending to the body as if it was standing still on the feet.
+
+If I am eating, first I straighten the spine as erect as possible, which is always seen by the body and mind as a chore, and then I "separate": the keeping the spine erect, the mechanical perceptions of chewing and the food texture, the perceptions of taste and odours, the pleasant feeling, and the thought that I eat to fulfill the holy life. So, I try to equally attend these 5 independent sub scenes going on. By doing so, multiple signs of the non attractive aspects of the experience I was previously infatuated with, become available to be attended, such as the texture, odour, and taste of the food, without me even attempting to perceive any kind of asubha.
+
+In both cases the pleasant feeling remains there, but the mind intoxication with the feeling lessens a big deal.
+As I understand, to unresist the feeling the thought of "the body is there" should be enough. Thus, I find impossible to believe that what I am doing with the pleasant feeling is just recollecting the body. However, in the suttas it seems that doing whatever it takes at the level of perceptions as to make unwholesome qualities to decline to be always fine... and the delight in the sensual activities do decline. I wonder if by these kind of "artificial" unresisting, within time, I will learn how to not get lost in the pleasant feeling by merely recollection the thought "the body is there".
+
+Question) Is this way to unresist the feeling correct?
+
+With unresisting the unpleasant feeling I don't have hard time to "forget about it"; I assume that's because the citta see the new situation as more desirable. Whereas with unresisting the pleasant feeling it's easy to slide back to delighting in the pleasant feeling that never went way; it seems clear that the citta does not prefer the new situation, and it's successful at distracting myself.
+
+With the neither unpleasant nor pleasant feeling... I do not see the the phenomena of the mind, or me, resisting it. Or more concretely, I do not see any difference between the tendency to absorb in thoughts when there's an obvious neutral feeling, than when there's a pleasant or unpleasant feeling.
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/19trhdt7lrgqq/)** _2026-12-07 12:23:31_
+
+It sounds like you are greatly overcomplicating things for yourself, and probably at the same time overlooking straightforward and relatively accessible efforts that could otherwise be made in the right direction. 
+
+Train in the precepts and make the effort to not act out of obvious greed, aversion or distraction wherever you become aware of them. Uncover your bodily, verbal and mental actions as MN 61 advises, by holding up a mirror to yourself and not giving yourself excuses for anything you do. 
+
+Don't worry about the subtleties of resisting and unresisting whatever feeling you experience. You can't choose to unresist things directly, or force your mind into it. Whatever comes up through doing the basic practice described above, is the feeling you have to live with whether you want it or not – whether pain, pleasure, boredom, uncertainty, doubt. 
+
+It's nothing but
+ greed, aversion and distraction, and actions rooted in greed, aversion and distraction, that fuel the mind's resistance against feeling.
 
 
 ---

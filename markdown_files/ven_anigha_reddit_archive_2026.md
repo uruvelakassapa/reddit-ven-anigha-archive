@@ -9,6 +9,36 @@ toc-depth: 2
 
 # Ven Anīgha Reddit Archive 2026
 
+**r/HillsideHermitage** | Posted by Acceptable_Put_2967 _2026-12-09 01:02:36_
+### [Perspectives & Advice](https://www.reddit.com/r/HillsideHermitage/comments/1ygdhvf/perspectives_advice/)
+
+**Little context:** I have been very scrupulously fulfilling the five precepts plus celibacy (although I have some problem with restraint regarding agreeable forms seen by the eye) plus not eating after lunch for at least a year.
+
+Recently I have been shifting my practice from the Goenka tradition (which puts emphasis on "meditation" technique but also some degree of Sila) towards what I understand is HH approach so in the last months I have been working more on sense restraint and watching the movements of the Citta according to the vedana of the moment and the pressures for sensual lust. I am also considering moving to a more secluded place (for the last months I have been living in a big city with my old parents and I am not sure is the best environment).
+
+**Question:** It is about entertainment. I have known for some years now that I need to restrain myself in this aspect to go further in life and not to mention on the Buddha´s path. I mostly fail at this by spending a lot of time on youtube, reddit, social media and news. 
+
+Besides the pressure I feel I see two additional problems in quitting this addiction or habit. The first is that a very small amount of news and some degree of wholesome content on youtube and reddit is not really in itself a problem at the moment for me but once I am in this terrain its difficult to draw the line. The second and most important is that at the moment I am not working and there isnt much I need to do during the day so if I quit this entertainment what am I supposed to do with all the free hours that I have in the day? Sitting or walking for hours and hours just contemplating the Citta? Some charity work?
+
+I would appreciate any reflections or criticism you may have on this. Thanks for reading, and have a nice day.
+
+
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1ygdhvf/perspectives_advice/19tv2nq7sj4sj/)** _2026-12-09 12:41:54_
+
+'Non-activity' or 'just contemplating the citta' is NOT the point at this stage.
+The priority should be studying the suttas and the talks, thinking about them, re-studying them, and learning more accurately what the practice entails, what to look for, how to attend to things and think in the right way. That alone should give you plenty to do.  
+
+Aside from this, If you find yourself with too much free time, you can find
+ useful and beneficial things to do or to learn. MANUAL, not on a screen. Even better if it forces you to go out of comfort zones and to become more capable, independent and able to look after yourself in the world. Charity work is fine, as long as it's not too unnecessarily distracting (some forms of volunteering are really more of an excuse for socialising.) This obviously doesn't mean making yourself busy all day long,
+ it's good to leave at least some time to 
+study, think and be alone with yourself. 
+
+As for entertainment, if youtube is too addictive, don't use youtube. You can find all the talks on the archive on the HH website. Don't look at or listen to news. If you can't avoid it and have to listen to it, then sure, that's not a problem in itself, but there's absolutely no reason to seek it out.
+
+
+---
+
 **r/HillsideHermitage** | Posted by Either-Ad-3561 _2026-12-04 08:09:12_
 ### [How to avoid delight in ordinary activity like food](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/)
 
@@ -33,6 +63,17 @@ Pleasantness in itself is not the problem, careless and ignorant engagement towa
 Practically, one has to initially make an active effort to develop/uncover the context for eating that contains and undermines the delight in it, because that context is being overlooked by default.  
 
  E.g. Contemplating the body as an organ-filled heap that is utterly dependent on this fuel that it burns through every day; the fact that you have absolutely no notion of, let alone a say in, what happens to the food, how it is processed and what consequences it has in your body after you swallow it; the fact that if you were to stop eating, you would die, and so lose any chance of practicing the Dhamma rightly so as to overcome the desire for food, and for everything else.
+
+**[Sister_Medhini](https://www.reddit.com/r/HillsideHermitage/comments/1ycisom/how_to_avoid_delight_in_ordinary_activity_like/19trhdt7lrgqq/)** _2026-12-07 12:23:31_ *(in reply to meshinthesky)*
+
+It sounds like you are greatly overcomplicating things for yourself, and probably at the same time overlooking straightforward and relatively accessible efforts that could otherwise be made in the right direction. 
+
+Train in the precepts and make the effort to not act out of obvious greed, aversion or distraction wherever you become aware of them. Uncover your bodily, verbal and mental actions as MN 61 advises, by holding up a mirror to yourself and not giving yourself excuses for anything you do. 
+
+Don't worry about the subtleties of resisting and unresisting whatever feeling you experience. You can't choose to unresist things directly, or force your mind into it. Whatever comes up through doing the basic practice described above, is the feeling you have to live with whether you want it or not – whether pain, pleasure, boredom, uncertainty, doubt. 
+
+It's nothing but
+ greed, aversion and distraction, and actions rooted in greed, aversion and distraction, that fuel the mind's resistance against feeling.
 
 
 ---
